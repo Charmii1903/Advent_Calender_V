@@ -3,7 +3,7 @@ export const settings = {
   recipientName: 'Visha',
   senderName: 'Charmi',
   year: 2026,
-  testMode: true,
+  testMode: false,
   contactPhone: '',
   contactEmail: ''
 }
